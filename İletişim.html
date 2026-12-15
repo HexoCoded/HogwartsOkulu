@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Okulu - İletişim</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <!-- ÜST MENÜ BÖLÜMÜ -->
+    <header class="ust-menu">
+        <div class="konteyner menu-ic">
+            <!-- Sol taraf: Yuvarlak okul logosu ve okul adı -->
+            <a href="AnaSayfa.html" class="logo-alani">
+                <img src="Resimler/logo.png" alt="Hogwarts Okulu Arması" class="logo-resim">
+                <span class="site-adi">Hogwarts Okulu</span>
+            </a>
+
+            <!-- Sağ taraf: Gezinme menüsü (İletişim sayfası aktif) -->
+            <nav>
+                <ul class="nav-listesi">
+                    <li><a href="AnaSayfa.html">Ana Sayfa</a></li>
+                    <li><a href="Duyurular.html">Duyurular</a></li>
+                    <li><a href="Akademik.html">Akademik</a></li>
+                    <li><a href="İletişim.html" class="aktif">İletişim</a></li>
+                    <li><a href="Duyurular.html" class="arama-simgesi" title="Duyurularda Ara">⌕</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ANA İÇERİK ALANI -->
+    <main class="konteyner">
+        <!-- SAYFA BAŞLIĞI -->
+        <section class="sayfa-baslik-alani">
+            <h1 class="sayfa-baslik"><span class="baslik-sus">✦ ──</span> Bizimle İletişime Geçin <span class="baslik-sus">── ✦</span></h1>
+            <p class="sayfa-alt-baslik">Baykuş Postası veya Kampüs Ziyareti</p>
+        </section>
+
+        <!-- İKİ SÜTUNLU İLETİŞİM ALANI: form ,kampüs haritası -->
+        <section class="iletisim-izgara">
+
+            <!-- SOL KART: Baykuş Postası İletişim Formu -->
+            <article class="iletisim-karti">
+                <h2>
+                    <img src="Resimler/ikon-baykus.png" alt="Baykuş Postası İkonu" class="baslik-ikon">
+                    Baykuş Postası &amp; İletişim Formu
+                </h2>
+
+                <form action="#gonderildi" method="get">
+                    <!-- İsim / Soyisim giriş alanı -->
+                    <div class="form-grubu">
+                        <label for="isim">İsim / Soyisim</label>
+                        <input type="text" id="isim" name="isim" placeholder="Örn: Harry Potter" required>
+                    </div>
+
+                    <!-- E-posta giriş alanı -->
+                    <div class="form-grubu">
+                        <label for="eposta">Baykuş Adresi (E-posta)</label>
+                        <input type="email" id="eposta" name="eposta" placeholder="Örn: h.potter@hogwarts.edu" required>
+                    </div>
+
+                    <!-- Mesaj giriş alanı -->
+                    <div class="form-grubu">
+                        <label for="mesaj">Mesajınız</label>
+                        <textarea id="mesaj" name="mesaj" rows="6" placeholder="Mesajınızı buraya yazın..." required></textarea>
+                    </div>
+
+                    <!-- Form gönderme butonu -->
+                    <div class="form-buton-alani">
+                        <button type="submit" class="gonder-btn">
+                            <img src="Resimler/muhur-baykus.png" alt="Balmumu Mühür" class="muhur-resim">
+                            Baykuş Gönder
+                        </button>
+                    </div>
+
+                    <!-- Form gönderim onay mesajı -->
+                    <div id="gonderildi" class="form-onay">
+                        ✉ Baykuşunuz yola çıktı! Mesajınız Hogwarts Müdüriyeti'ne iletildi.
+                    </div>
+
+                    <p class="form-not">Resmi Baykuş İletişim Hattı • Cevap süresi: 1 iş günü (hava koşullarına bağlı)</p>
+                </form>
+            </article>
+
+            <!-- SAĞ KART: Kampüs Haritası ve Okul Adres Bilgileri -->
+            <article class="iletisim-karti">
+                <h2>
+                    <img src="Resimler/ikon-sato.png" alt="Hogwarts Şatosu İkonu" class="baslik-ikon">
+                    Kampüs Yerleşkesi
+                </h2>
+
+                <img src="Resimler/hogwarts-harita.jpeg" alt="Hogwarts Kampüs Haritası" class="harita-resim">
+
+                <ul class="adres-listesi">
+                    <li><strong>Konum:</strong> Highlands, İskoçya</li>
+                    <li><strong>Müdüriyet Ofisi:</strong> Büyük Kule, 3. Kat</li>
+                    <li><strong>Baykuş Kulesi Posta Kodu:</strong> H-007</li>
+                    <li><strong>Ziyaret İzni:</strong> Bakanlık ve Okul İzni Gereklidir</li>
+                </ul>
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="konteyner">
+            <p>❖ © Hogwarts Cadılık ve Büyücülük Okulu • Tüm Hakları Saklıdır ❖</p>
+        </div>
+    </footer>
+
+</body>
+</html>
