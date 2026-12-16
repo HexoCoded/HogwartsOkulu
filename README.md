@@ -1,5 +1,6 @@
 # Hogwarts Cadılık ve Büyücülük Okulu Web Sitesi
 
+https://scriptorix0.github.io/HogwartsOkulu/
 Bu proje, Bilgisayar Mühendisliğine Giriş dersi dönem ödevi için hazırladığım 4 sayfalık bir okul tanıtım sitesidir. Projede sadece HTML ve CSS ile çalıştım.
 
 ## Sayfalar
